@@ -1,3 +1,28 @@
+- title: "Lizan's award covered in the media"
+  date: 2026-12-01
+  type: achievement
+  category: "Media"
+  image: "/assets/images/news/2026/lizan-article-2026-11.png"
+  description: "In the Pan IIM World Management Conference, Lizan Pereira won the best paper award, which has got some coverage in the local news outlet."
+  links:
+    - label: "Read the news"
+      url: "https://yutipnews.com/news/11th-pan-iim-world-management-conference-2026-concludes-on-a-high-note-at-iim-shillong/"
+
+- title: "Ms. Lizan wins best paper award"
+  date: 2026-11-30
+  type: achievement
+  category: "Award"
+  image: "/assets/images/news/2026/lizan-bestpaper-2026-11.png"
+  description: "Ms. Lizan Pereira wins the best paper award in the Pan IIM World Management Conference under the AI, Information Systems, and Analytics track."
+
+- title: "Ashish's visit to IIMB for his MS thesis work concluded"
+  date: 2026-11-27
+  type: group-update
+  category: "People"
+  image: "/assets/images/news/2026/ashish-2026-11.png"
+  description: "Mr. Ashish visited IIM Bangalore for four months to work on his MS thesis. He has completed his first semester and has made good progress on the work."
+
+
 - title: "Read the preprint of our paper on LLM-assisted hiring" 
   date: 2026-11-19
   type: research-update
