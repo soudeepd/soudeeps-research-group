@@ -16,6 +16,16 @@
     - label: "Buy from Amazon"
       url: "https://www.amazon.in/Mathematical-Techniques-Competitive-Examinations-Debangan/dp/9393330107/"
 
+- title: "Data-Driven Estimation of Rare Event Probabilities for Spatial Extremes"
+  category: seminar-slides
+  presenter: "Madhab Barman"
+  event: "Selected talk, IMRC Conference 2026, Ahmedabad"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/slides/Madhab_IMRC_talk.pdf"
+
+
 - title: "Does economic strength or political and civil freedom improve international tourism? An econometric analysis"
   category: seminar-slides
   presenter: "Amrutha Seshagiri"
