@@ -16,10 +16,46 @@
     - label: "Buy from Amazon"
       url: "https://www.amazon.in/Mathematical-Techniques-Competitive-Examinations-Debangan/dp/9393330107/"
 
+- title: "Forecasting football league standings: A dynamic framework for sports business decisions"
+  category: seminar-slides
+  presenter: "Soudeep Deb"
+  event: "Plenary talk, MathSport Asia 2026 Conference, Kozhikode, India"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/slides/Soudeep_2026_MathSport.pdf"
+
+- title: "Within-game forecasting in T20 cricket and its usefulness in strategic decision making"
+  category: seminar-slides
+  presenter: "Shobhit Gupta"
+  event: "Technical talk, MathSport Asia 2026 Conference, Kozhikode, India"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/slides/Shobhit_2026_MathSport.pdf"
+
+- title: "From Prediction to Payoff: Do complex team-picking methods really win more in big fantasy cricket contests?"
+  category: seminar-slides
+  presenter: "Soubhagya Mondal"
+  event: "Technical talk, MathSport Asia 2026 Conference, Kozhikode, India"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/slides/Soubhagya_2026_MathSport.pdf"
+
+- title: "Spatial Modelling of Water Pollution and its Policy Implications: A case study of Karnataka in India"
+  category: seminar-slides
+  presenter: "Lizan Pereira"
+  event: "Selected talk, IMRC Conference 2026, Ahmedabad, India"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/slides/IMRC_Lizan_Final.pptx"
+
 - title: "Data-Driven Estimation of Rare Event Probabilities for Spatial Extremes"
   category: seminar-slides
   presenter: "Madhab Barman"
-  event: "Selected talk, IMRC Conference 2026, Ahmedabad"
+  event: "Selected talk, IMRC Conference 2026, Ahmedabad, India"
   year: December 2026
   links:
     - label: "Download slides"

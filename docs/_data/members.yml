@@ -63,6 +63,33 @@
   webpage: https://sites.google.com/view/shamriddha/bio 
 
 
+- id: muskan-kumari
+  name: Muskan Kumari
+  category: other
+  image: /assets/images/members/Muskan_Kumari.png
+  role: BS-MS Student, IISER Thiruvananthapuram, working since 2026
+  themes: Financial data · Deep learning · Time series
+  email: muskan23@iisertvm.ac.in
+  webpage: https://www.linkedin.com/in/muskan-kumari-5bb884287/
+
+- id: ashish-yadav
+  name: Ashish Yadav
+  category: other
+  image: /assets/images/members/Ashish_Yadav.jpg
+  role: MS Student, IISER Mohali, working since 2026
+  themes: Financial data · Deep learning · Time series
+  email: ms22168@iisermohali.ac.in
+  webpage: https://www.linkedin.com/in/ashish-yadav-4b44a221a/
+
+- id: soubhagya-mondal
+  name: Soubhagya Mondal
+  category: other
+  image: /assets/images/members/Soubhagya_mondal.jpg
+  role: MStat Student, ISI Kolkata, working since 2026
+  themes: Sports analytics · Machine learning · Bayesian network
+  email: soubhagyam866@gmail.com
+  webpage: https://www.linkedin.com/in/soubhagya-mondal-1b3082323/
+
 - id: thaha-uwaise
   name: Thaha Uwaise
   category: other
@@ -80,22 +107,4 @@
   themes: Financial data · Deep learning · Time series
   email: anitha.pathlavath@iimb.ac.in
   webpage: https://www.linkedin.com/in/anitha-rathod-952b57250/
-
-- id: muskan-kumari
-  name: Muskan Kumari
-  category: other
-  image: /assets/images/members/Muskan_Kumari.png
-  role: BS-MS Student, IISER Thiruvananthapuram, working since 2026
-  themes: Financial data · Deep learning · Time series
-  email: muskan23@iisertvm.ac.in
-  webpage: https://www.linkedin.com/in/muskan-kumari-5bb884287/
-
-- id: ashish-yadav
-  name: Ashish Yadav
-  category: other
-  image: /assets/images/members/Ashish_Yadav.jpg
-  role: MS Student, IISER Mohali, working since 2026
-  themes: Financial data · Deep learning · Time series
-  email: ms22168@iisermohali.ac.in
-  webpage: 
 
