@@ -58,9 +58,9 @@ This page collects books, seminar slides, study materials, and other academic re
           {% for link in item.links %}
             {% assign first_char = link.url | slice: 0 %}
             {% if first_char == "/" %}
-              <a href="{{ site.baseurl }}{{ link.url }}" target="_blank" rel="noopener">Download slides</a>
+              <a href="{{ site.baseurl }}{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
             {% else %}
-              <a href="{{ link.url }}" target="_blank" rel="noopener">Download slides</a>
+              <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
             {% endif %}
           {% endfor %}
         </div>
@@ -70,16 +70,10 @@ This page collects books, seminar slides, study materials, and other academic re
     <p class="seminar-slide-meta">
       {% if item.presenter %}
         {{ item.presenter }}
-      {% elsif item.authors %}
-        {{ item.authors }}
       {% endif %}
-
       {% if item.event %}
         · {{ item.event }}
-      {% elsif item.conference %}
-        · {{ item.conference }}
       {% endif %}
-
       {% if item.year %}
         · {{ item.year }}
       {% endif %}

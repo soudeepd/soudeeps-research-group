@@ -883,6 +883,9 @@ h3 {
 .seminar-slide-links {
   display: flex;
   justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
 }
 
 .seminar-slide-links a {
