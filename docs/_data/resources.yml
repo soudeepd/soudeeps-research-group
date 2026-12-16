@@ -23,7 +23,19 @@
   year: December 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/Soudeep_2026_MathSport.pdf"
+      url: "/assets/resources/seminar-slides/Soudeep_2026_MathSport.pdf"
+
+- title: "Data-driven IPL auction valuation: A game-theoretic and simulation-based approach to player bidding"
+  category: seminar-slides
+  presenter: "Pratik Sahu"
+  event: "Technical talk, MathSport Asia 2026 Conference, Kozhikode, India"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/seminar-slides/Pratik_2026_MathSport.pdf"
+    - label: "View IPL 2027 simulator"
+      url: "/assets/resources/others/IPL_2027_auction_model_website.html"
+
 
 - title: "Within-game forecasting in T20 cricket and its usefulness in strategic decision making"
   category: seminar-slides
@@ -32,7 +44,7 @@
   year: December 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/Shobhit_2026_MathSport.pdf"
+      url: "/assets/resources/seminar-slides/Shobhit_2026_MathSport.pdf"
 
 - title: "From Prediction to Payoff: Do complex team-picking methods really win more in big fantasy cricket contests?"
   category: seminar-slides
@@ -41,7 +53,7 @@
   year: December 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/Soubhagya_2026_MathSport.pdf"
+      url: "/assets/resources/seminar-slides/Soubhagya_2026_MathSport.pdf"
 
 - title: "Spatial Modelling of Water Pollution and its Policy Implications: A case study of Karnataka in India"
   category: seminar-slides
@@ -50,7 +62,7 @@
   year: December 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/IMRC_Lizan_Final.pptx"
+      url: "/assets/resources/seminar-slides/IMRC_Lizan_Final.pptx"
 
 - title: "Data-Driven Estimation of Rare Event Probabilities for Spatial Extremes"
   category: seminar-slides
@@ -59,7 +71,7 @@
   year: December 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/Madhab_IMRC_talk.pdf"
+      url: "/assets/resources/seminar-slides/Madhab_IMRC_talk.pdf"
 
 
 - title: "Does economic strength or political and civil freedom improve international tourism? An econometric analysis"
@@ -69,7 +81,7 @@
   year: August 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/Amrutha_COMPSTAT2026_talk.pdf"
+      url: "/assets/resources/seminar-slides/Amrutha_COMPSTAT2026_talk.pdf"
 
 - title: "Data-Driven Estimation of Rare Event Probabilities for Spatial Extremes"
   category: seminar-slides
@@ -78,7 +90,7 @@
   year: June 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/Madhab_ISNPS_talk.pdf"
+      url: "/assets/resources/seminar-slides/Madhab_ISNPS_talk.pdf"
 
 - title: "Nonparametric regression of spatio-temporal data using infinite-dimensional covariates"
   category: seminar-slides
@@ -96,7 +108,7 @@
   year: May 2026
   links:
     - label: "Download slides"
-      url: "/assets/resources/slides/AUEB_talk.pdf"
+      url: "/assets/resources/seminar-slides/AUEB_talk.pdf"
 
 - title: "Some Nonparametric Methods for Analyzing Financial Data"
   category: seminar-slides
