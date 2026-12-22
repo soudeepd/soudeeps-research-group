@@ -7,7 +7,7 @@ permalink: /contact/
 <div class="contact-social">
 
   <a
-    href="https://www.linkedin.com/company/the-signal-group/"
+    href="https://www.linkedin.com/company/signal-lab-by-deb/"
     class="linkedin-follow-button"
     target="_blank"
     rel="noopener noreferrer"
