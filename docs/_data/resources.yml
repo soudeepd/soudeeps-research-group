@@ -135,7 +135,7 @@
     - label: "Guide"
       url: "/assets/resources/study-materials/documents/R_and_RStudio_Getting_Started_Guide.pdf"
     - label: "R script"
-      url: "/assets/resources/study-materials/datasets/R_Basics_and_UrbanMart_EDA.R"
+      url: "/assets/resources/study-materials/scripts/R_Basics_and_UrbanMart_EDA.R"
     - label: "Dataset"
       url: "/assets/resources/study-materials/datasets/UrbanMart_dataset.xlsx"
 
