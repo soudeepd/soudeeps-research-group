@@ -16,6 +16,15 @@
     - label: "Buy from Amazon"
       url: "https://www.amazon.in/Mathematical-Techniques-Competitive-Examinations-Debangan/dp/9393330107/"
 
+- title: "A Data-Driven Approach to Spatial Zoning in Dynamic Real Estate Markets"
+  category: seminar-slides
+  presenter: "Soudeep Deb"
+  event: "Invited talk, IISA Conference 2026, Varanasi, India"
+  year: December 2026
+  links:
+    - label: "Download slides"
+      url: "/assets/resources/seminar-slides/Soudeep_2026_IISA.pdf"
+	
 - title: "Forecasting football league standings: A dynamic framework for sports business decisions"
   category: seminar-slides
   presenter: "Soudeep Deb"
