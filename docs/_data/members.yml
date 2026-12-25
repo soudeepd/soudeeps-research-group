@@ -43,6 +43,24 @@
   email: shobhit.gupta25@iimb.ac.in
   webpage: https://www.linkedin.com/in/shobhit-guptaa-b86478118/
 
+- id: pratik-sahu
+  name: Pratik Sahu
+  category: phd
+  image: /assets/images/members/Pratik_Sahu.png
+  role: PhD student, IIM Bangalore (exp 2031)
+  themes: Statistical learning · Sports analytics · Game theory 
+  email: pratik.sahu26@iimb.ac.in
+  webpage: https://sites.google.com/view/pratik-sahu
+
+- id: varsha-rani
+  name: Varsha Rani
+  category: phd
+  image: /assets/images/members/Varsha_Rani.png
+  role: PhD student, IIM Bangalore (exp 2031)
+  themes: Public health · Spatial modeling · Statistical learning 
+  email: varsha.rani26@iimb.ac.in
+  webpage: https://www.iimb.ac.in/node/9839
+
 
 - id: madhab-barman
   name: Madhab Barman
